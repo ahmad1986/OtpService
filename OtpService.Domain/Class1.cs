@@ -1,6 +1,7 @@
-﻿namespace OtpService.Domain;
+namespace OtpService.Domain;
 
-public class Class1
-{
-
-}
+/// <summary>
+/// Marker file for OtpService.Domain project.
+/// Domain entities, value objects, and exception types are defined in this layer.
+/// </summary>
+internal static class DomainAssemblyMarker;
